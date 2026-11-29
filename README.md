@@ -46,3 +46,13 @@ The Nmap TCP Connect Scan was performed against the local machine
 The TCP Connect Scan successfully checked the TCP ports on the local machine. All scanned ports were closed, indicating that no services were listening on those ports.
 
 ![Nmap TCP Connect Scan](05-nmap-tcp-connect.png)
+
+### Comparison of Nmap Scan Results
+
+The three scans produced different outputs:
+
+- `-sV`: Detects service versions.
+- `-v`: Displays detailed scanning information.
+- `-sT`: Performs a TCP Connect Scan.
+
+All three scans showed that the host was up, but all 1,000 scanned ports were closed.
