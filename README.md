@@ -27,3 +27,10 @@ The Nmap service version detection scan was performed against the local machine
 The scan successfully identified the local host status and checked the available TCP ports. However, no open ports or running services were detected.
 
 ![Nmap Service Version Scan](03-nmap-service-version.png)
+
+### Step 4: Nmap Verbose Scan
+
+The Nmap verbose scan was performed against the local machine
+The verbose option provides additional details about the scanning process, including the target host and scanning progress.
+
+![Nmap Verbose Scan](04-nmap-verbose.png)
