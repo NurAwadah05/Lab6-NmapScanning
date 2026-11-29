@@ -56,3 +56,13 @@ The three scans produced different outputs:
 - `-sT`: Performs a TCP Connect Scan.
 
 All three scans showed that the host was up, but all 1,000 scanned ports were closed.
+
+### Step 6: Scan First 100 Ports
+
+The first 100 TCP ports of scanme.nmap.org were scanned 
+- The target host was up.
+- Ports 21 (FTP), 22 (SSH), and 80 (HTTP) were open.
+- 88 ports were filtered.
+- Other detected ports were closed.
+
+![First 100 Ports Scan](06-nmap-first-100-ports.png)
