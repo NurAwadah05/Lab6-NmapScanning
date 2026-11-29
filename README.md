@@ -76,3 +76,9 @@ The first 1,000 TCP ports of scanme.nmap.org were scanned
 - 989 ports were filtered.
 
 ![Ports 1-1000 Scan](07-nmap-ports-1-1000.png)
+
+### Step 8: Nmap Help
+
+The `nmap --help` command was used to display the available Nmap commands, scanning options, and their functions.
+
+![Nmap Help](08-nmap-help.png)
