@@ -82,3 +82,21 @@ The first 1,000 TCP ports of scanme.nmap.org were scanned
 The `nmap --help` command was used to display the available Nmap commands, scanning options, and their functions.
 
 ![Nmap Help](08-nmap-help.png)
+
+### Step 9: Nmap Fast Scan
+
+The Nmap Fast Scan was performed on scanme.nmap.org using the following command:
+
+```bash
+nmap -F scanme.nmap.org
+```
+
+**Observation:**
+
+The `-F` option scans fewer ports than the default scan, allowing Nmap to perform a faster scan.
+
+![Nmap Fast Scan](09-nmap-fast-scan.png)
+
+### Conclusion
+
+This lab introduced different Nmap scanning techniques, including service version detection, verbose scanning, TCP Connect scanning, and port scanning. The activity also explored additional Nmap features using the help command.
