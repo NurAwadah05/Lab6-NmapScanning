@@ -34,3 +34,15 @@ The Nmap verbose scan was performed against the local machine
 The verbose option provides additional details about the scanning process, including the target host and scanning progress.
 
 ![Nmap Verbose Scan](04-nmap-verbose.png)
+
+### Step 5: Nmap TCP Connect Scan
+
+The Nmap TCP Connect Scan was performed against the local machine 
+- The target host (127.0.0.1) was found to be up.
+- Nmap scanned 1,000 TCP ports.
+- All 1,000 ports were found to be closed.
+- No open ports were detected.
+- The scan reported connection refused for the closed ports.
+The TCP Connect Scan successfully checked the TCP ports on the local machine. All scanned ports were closed, indicating that no services were listening on those ports.
+
+![Nmap TCP Connect Scan](05-nmap-tcp-connect.png)
