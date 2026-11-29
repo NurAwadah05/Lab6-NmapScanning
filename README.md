@@ -13,3 +13,17 @@ A local HTTP server was created using Python on Kali Linux. The server was confi
 The output confirmed that the HTTP server was running successfully on port 8000. This server was prepared as the target for the Nmap scanning activity.
 
 ![HTTP Server](02-http-server.png)
+
+### Step 3: Nmap Service Version Detection
+
+The Nmap service version detection scan was performed against the local machine 
+
+**Observation:**
+- The target host (127.0.0.1) was found to be up.
+- Nmap scanned 1,000 TCP ports.
+- All 1,000 scanned ports were found to be closed.
+- No open services were detected during the scan.
+
+The scan successfully identified the local host status and checked the available TCP ports. However, no open ports or running services were detected.
+
+![Nmap Service Version Scan](03-nmap-service-version.png)
