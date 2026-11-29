@@ -66,3 +66,13 @@ The first 100 TCP ports of scanme.nmap.org were scanned
 - Other detected ports were closed.
 
 ![First 100 Ports Scan](06-nmap-first-100-ports.png)
+
+### Step 7: Scan Ports 1–1000
+
+The first 1,000 TCP ports of scanme.nmap.org were scanned 
+- The target host was up.
+- Ports 21 (FTP), 22 (SSH), and 80 (HTTP) were open.
+- 8 ports were closed.
+- 989 ports were filtered.
+
+![Ports 1-1000 Scan](07-nmap-ports-1-1000.png)
